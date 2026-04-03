@@ -1,0 +1,82 @@
+// ADK / Boardlet — Figma node 4066:1286276
+
+:host {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.boardlet {
+  background: var(--adk-boardlet-bg);
+  border-radius: var(--radius-card);
+  box-shadow: var(--elevation-height);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+// ── Header ────────────────────────────────────────────────────────────────────
+
+.boardlet__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 20px 24px 16px;
+  flex-shrink: 0;
+  background: var(--adk-boardlet-bg);
+  border-radius: var(--radius-card) var(--radius-card) 0 0;
+}
+
+.boardlet__heading {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.boardlet__title {
+  margin: 0;
+  font-family: var(--font-headline);
+  font-size: var(--type-headline-03-size);   // 18px
+  font-weight: var(--type-headline-03-weight); // 600
+  line-height: var(--type-headline-03-line); // 24px
+  color: var(--adk-a80);
+  white-space: nowrap;
+}
+
+.boardlet__subtitle {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--type-body-02-size);   // 14px
+  font-weight: var(--type-body-02-weight); // 400
+  line-height: var(--type-body-02-line); // 18px
+  color: var(--adk-a80);
+}
+
+.boardlet__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-06); // 20px
+  flex-shrink: 0;
+}
+
+// ── Body ──────────────────────────────────────────────────────────────────────
+
+.boardlet__body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+
+// ── Placeholder — replaces Figma's #FF00C4 Placeholder token ─────────────────
+
+.boardlet__placeholder {
+  flex: 1;
+  min-height: 0;
+  margin: 0 12px 12px;
+  border-radius: var(--radius-tag); // 2px
+  background: var(--adk-a10);
+  border: 1px dashed var(--adk-a30);
+}

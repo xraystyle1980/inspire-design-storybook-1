@@ -1,0 +1,31 @@
+<!-- ADK / Boardlet — Figma node 4066:1286276 -->
+<div class="boardlet" data-figma-node="4066:1286276">
+
+  <!-- ── Header — Figma node 552:47358 ── -->
+  <header class="boardlet__header" data-figma-node="552:47358">
+
+    <!-- Title + Supporting text -->
+    <div class="boardlet__heading">
+      <p class="boardlet__title">{{ title() }}</p>
+      @if (supportingText()) {
+        <p class="boardlet__subtitle">{{ supportingText() }}</p>
+      }
+    </div>
+
+    <!-- Header-right actions slot -->
+    <div class="boardlet__actions">
+      <ng-content select="[boardletActions]" />
+    </div>
+
+  </header>
+
+  <!-- ── Body ── -->
+  @if (placeholder()) {
+    <div class="boardlet__placeholder" aria-hidden="true"></div>
+  } @else {
+    <div class="boardlet__body">
+      <ng-content />
+    </div>
+  }
+
+</div>
