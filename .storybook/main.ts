@@ -10,6 +10,11 @@ const config: StorybookConfig = {
     "@storybook/addon-docs",
     "@storybook/addon-onboarding"
   ],
-  "framework": "@storybook/angular"
+  "framework": {
+    "name": "@storybook/angular",
+    "options": {
+      "styles": ["src/styles.scss"]
+    }
+  }
 };
 export default config;

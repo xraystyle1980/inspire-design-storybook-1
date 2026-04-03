@@ -3,8 +3,7 @@ import { setCompodocJson } from "@storybook/addon-docs/angular";
 import docJson from "../documentation.json";
 setCompodocJson(docJson);
 
-// ADK token system — must load before any component story renders
-import '../src/styles.scss';
+// ADK token system is loaded via main.ts framework.options.styles — no import needed here.
 
 const preview: Preview = {
   parameters: {
